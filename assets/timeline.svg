@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" font-family="Georgia,'Times New Roman',serif">
+<rect width="880" height="220" fill="#ffffff" stroke="#000000"/>
+<line x1="70" y1="40" x2="810" y2="40" stroke="#000000" stroke-width="1"/>
+<line x1="110" y1="34" x2="110" y2="46" stroke="#000000" stroke-width="1"/>
+<text x="110" y="65" font-size="12" fill="#000000" text-anchor="middle">1</text>
+<text x="110" y="86" font-size="14" font-weight="bold" fill="#000000" text-anchor="middle">Baseline</text>
+<text x="110" y="112" font-size="12" fill="#333333" text-anchor="middle">Windows internals</text>
+<text x="110" y="130" font-size="12" fill="#333333" text-anchor="middle">Low-level C++</text>
+<text x="110" y="148" font-size="12" fill="#333333" text-anchor="middle">Binary analysis</text>
+<line x1="330" y1="34" x2="330" y2="46" stroke="#000000" stroke-width="1"/>
+<text x="330" y="65" font-size="12" fill="#000000" text-anchor="middle">2</text>
+<text x="330" y="86" font-size="14" font-weight="bold" fill="#000000" text-anchor="middle">Offensive research</text>
+<text x="330" y="112" font-size="12" fill="#333333" text-anchor="middle">Cheat development</text>
+<text x="330" y="130" font-size="12" fill="#333333" text-anchor="middle">DMA firmware</text>
+<text x="330" y="148" font-size="12" fill="#333333" text-anchor="middle">Kernel drivers</text>
+<text x="330" y="166" font-size="12" fill="#333333" text-anchor="middle">Pool Party Injection</text>
+<line x1="550" y1="34" x2="550" y2="46" stroke="#000000" stroke-width="1"/>
+<text x="550" y="65" font-size="12" fill="#000000" text-anchor="middle">3</text>
+<text x="550" y="86" font-size="14" font-weight="bold" fill="#000000" text-anchor="middle">Transition</text>
+<text x="550" y="112" font-size="12" fill="#333333" text-anchor="middle">Move to</text>
+<text x="550" y="130" font-size="12" fill="#333333" text-anchor="middle">defensive security</text>
+<line x1="770" y1="34" x2="770" y2="46" stroke="#000000" stroke-width="1"/>
+<text x="770" y="65" font-size="12" fill="#000000" text-anchor="middle">4</text>
+<text x="770" y="86" font-size="14" font-weight="bold" fill="#000000" text-anchor="middle">Current work</text>
+<text x="770" y="112" font-size="12" fill="#333333" text-anchor="middle">Binary reversing</text>
+<text x="770" y="130" font-size="12" fill="#333333" text-anchor="middle">Detection signatures</text>
+<text x="770" y="148" font-size="12" fill="#333333" text-anchor="middle">Protection mechanisms</text>
+</svg>
